@@ -49,7 +49,7 @@ jobs:
       # 3c MongoDB for the real-database tests: cached between runs, and started once here so a
       # download or runner problem fails this step with a clear name, not a test hook timeout.
       - name: Cache MongoDB binary
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: .mongodb-binaries
           key: mongodb-binary-${{ runner.os }}-8.2.6
